@@ -1,0 +1,357 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-color: #fcf8f2;
+    color: #4a3621;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+    /* Honeycomb Transparent Pattern Background */
+    background-image: url('honeycomb.jpg');
+    background-repeat: repeat; /* Honeycomb structures ka size control karne ke liye */
+    background-size: auto;
+}
+
+
+header {
+    background-color: #f7b731; /* Golden Yellow */
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+header::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 100%;
+    height: 10px;
+    background-image: radial-gradient(circle at 10px -5px, #f7b731 12px, transparent 13px);
+    background-size: 20px 20px;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+}
+
+
+nav{
+    display: flex;
+    gap: 20px;
+}
+
+
+.nav-btn {
+    background: #e67e22; /* Warm Honey Orange */
+    border: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 10px 24px;
+    cursor: pointer;
+    
+    /* Organic Splat/Honey Drop Shape (Irregular borders) */
+    border-radius: 30% 70% 70% 30% / 50% 60% 40% 50%;
+    
+    box-shadow: inset -3px -3px 0px rgba(0,0,0,0.15), 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Smooth bouncy effect */
+    position: relative;
+    overflow: hidden;
+}
+
+.nav-btn:hover {
+    background: #f39c12; /* Brighter Honey color */
+    transform: scale(1.08) translateY(-2px);
+    /* Shape badalna jaise liquid move ho raha ho */
+    border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+    box-shadow: inset -2px -2px 0px rgba(0,0,0,0.1), 0 6px 12px rgba(230, 126, 34, 0.3);
+}
+
+.nav-btn.active {
+    background: #fff; /* White base for contrast */
+    color: #d35400; /* Deep honey text */
+    font-weight: bold;
+    border-radius: 40% 60% 50% 50% / 60% 40% 60% 40%;
+    box-shadow: inset 0px 3px 5px rgba(0,0,0,0.2), 0 2px 4px rgba(0,0,0,0.05);
+}
+
+
+.nav-btn::before {
+    content: '';
+    position: absolute;
+    top: 5px;
+    left: 15%;
+    width: 70%;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+}
+
+#home {
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* Boxes ke darmiyan ka gap */
+    align-items: center;
+    padding: 10px;
+}
+
+.home-box {
+    /* rgba(255, 255, 255, 0.9) ka matlab hai 90% white aur 10% transparent */
+    background-color: rgba(255, 255, 255, 0.92); 
+    border: 2px solid #f7b731;
+    border-radius: 16px;
+    padding: 25px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 6px 15px rgba(74, 54, 33, 0.05);
+    text-align: center;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    cursor: pointer;
+}
+
+
+.home-box:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(230, 126, 34, 0.2);
+  border-color: #e09e00;
+}
+
+.intro-box h1 {
+    font-size: 28px;
+    color: #4a3621;
+    margin-bottom: 15px;
+}
+
+.hours-box h2, .location-box h2 {
+    color: #4a3621;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.hours-list {
+    list-style: none; /* Bullet points hatane ke liye */
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 300px;
+    margin: 0 auto; /* List ko box ke center mein karne ke liye */
+    text-align: left; /* Din aur time ka text left align rahega */
+}
+
+.hours-list li {
+    display: flex;
+    justify-content: space-between; /* Day left side par aur Time right side par */
+    font-size: 16px;
+    color: #5c4631;
+}
+
+
+
+
+
+.location-box p {
+    font-size: 16px;
+    color: #5c4631;
+}
+
+
+main {
+    flex: 1;
+    max-width: 800px;
+    width: 100%;
+    margin: 40px auto;
+    padding: 20px;
+   background: transparent;
+}
+
+.tab-content {
+    display: none;
+    animation: fadeIn 0.5s ease;
+}
+
+.tab-content.active-content {
+    display: block;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #f7b731;
+}
+
+p {
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+.main-img {
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.menu-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.menu-grid {
+    display: grid;
+    /* Agar screen badi hai to 2 columns banenge, mobile par khud hi 1 column ho jayega */
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px; /* Boxes ke darmiyan ka fasla */
+    padding:  20px 10px;
+}
+
+.menu-card {
+    background: #ffffff;
+    border: 2px solid #f7b731; /* Golden honey border */
+    border-radius: 15px; /* Soft rounded corners */
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(74, 54, 33, 0.05); /* Halka sa shadow drop */
+    transition: all 0.3s ease-in-out;
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px) scale(1.02); /* Box thoda upar uthega */
+    box-shadow: 0  12px 24px rgba(230, 126, 34, 0.2); /* Honey glow shadow */
+    background: #fffdf9; /* Halka sa warm touch background */
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    border-bottom: 1px dashed #f7b731; /* Dono ke niche dotted line */
+    padding-bottom: 8px;
+}
+
+.card-header h3 {
+    font-size: 20px;
+    color: #4a3621;
+    font-weight: 700;
+}
+
+.price {
+    background-color: #f7b731;
+    color: white;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.description {
+    font-size: 20px;
+    color: #6e543c;
+    line-height: 1.5;
+    text-align: left;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+.contact-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 10px;
+}
+
+.team-card {
+    background: #fffdf9;
+    border: 2px solid #f7b731;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Smooth bounce effect */
+}
+
+.role-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+
+.team-card h3 {
+    color: #4a3621;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+
+.role-tag {
+    display: inline-block;
+    background-color: #e67e22;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 3px 12px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.team-desc {
+    font-size: 18px;
+    color: #6e543c;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.team-contact {
+    font-size: 14px;
+    font-weight: bold;
+    color: #f7b731;
+}
+
+.team-card:hover {
+    transform: translateY(-8px) scale(1.02); /* Box lift aur thoda bada hoga */
+    background: #ffffff;
+    border-color: #e67e22;
+    box-shadow: 0 12px 24px rgba(230, 126, 34, 0.2); /* Warm honey glow */
+}
+
+.team-card:hover .role-icon {
+    transform: scale(1.2) rotate(5deg);
+}
+
+
+footer {
+    background-color: #4a3621;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
