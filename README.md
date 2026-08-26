@@ -50,9 +50,9 @@ No additional dependencies or installation are required.
 
 Add screenshots of the website here to showcase the design and user interface.
 
-![Breakfast Bar Homepage](screenshots/home.png)
-![Breakfast Bar Menupage](screenshot/menu.png)
-![Breakfast Bar Contactpage](screenshots/contact.png)
+![Homepage](screenshots/home.png)
+![Menupage](screenshot/menu.png)
+![Contactpage](screenshots/contact.png)
 
 ## 📚 What I Learned
 
